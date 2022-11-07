@@ -1,1 +1,1 @@
-Welcome to the eotds wiki!
+Welcome to the EOTDL wiki!
