@@ -1,10 +1,10 @@
 ## AI Ready
 
-An emerging concept that, in analogy to ARD, describes a higher level of data preparation that allows for the direct employment of the data in AI / ML workflows. AI- readiness also refer to self-explanatory TDS or models that simplify the use by non (EO) domain experts. FAIR data principles arguably will play a key role in the definition of Ai-readiness in EO.  
+An emerging concept that, in analogy to ARD, describes a higher level of data preparation that allows for the direct employment of the data in AI / ML workflows. AI- readiness also refer to self-explanatory TDS or models that simplify the use by non (EO) domain experts. FAIR data principles arguably will play a key role in the definition of Ai-readiness in EO.
 
 ## Analysis Ready Data
 
-Analysis Ready EO datasets have been processed and pre-processed to a mature level that allows the direct use of the data in analytics such as time series analysis. ARD data should ensure that observed trends or other features are not related to inconsistencies of data calibration. ARD specifications are often specific to their application domain e.g. CEOS defined ARD for land applications (CARD4L) which includes surface reflectance and backscatter measurements. Level-1 or Level-2 EO datasets with sufficient level of (geometric, radiometric and spectral) pre-processing that allows for the direct employment of the data in e.g. time-series analysis. ARD data should ensure that observed trends or other features are not related to inconsistencies of data calibration. ARD considerations are also critical for enabling interoperability between various sensor observations. The CARD4L ARD specification is gaining widespread adoption in the EO community and industry. 
+Analysis Ready EO datasets have been processed and pre-processed to a mature level that allows the direct use of the data in analytics such as time series analysis. ARD data should ensure that observed trends or other features are not related to inconsistencies of data calibration. ARD specifications are often specific to their application domain e.g. CEOS defined ARD for land applications (CARD4L) which includes surface reflectance and backscatter measurements. Level-1 or Level-2 EO datasets with sufficient level of (geometric, radiometric and spectral) pre-processing that allows for the direct employment of the data in e.g. time-series analysis. ARD data should ensure that observed trends or other features are not related to inconsistencies of data calibration. ARD considerations are also critical for enabling interoperability between various sensor observations. The CARD4L ARD specification is gaining widespread adoption in the EO community and industry.
 
 ## Analysis Ready Cloud Optimized Data
 
@@ -38,7 +38,7 @@ The process of splitting the data, for example into train validation and test se
 
 Procedure to verify that our assumptions about the data are correct and stay correct even for new data to be added in an existing dataset and/or brand-new datasets. Techniques commonly used are: hypothesis testing, deterministic test (verifying data attributes measurable without uncertainty (number of columns, categorical variable values, legal range for numerical variables, etc.), non-deterministic test (comparing the current dataset with a fixed reference one), etc.
 
-## Dataset
+## Dataset
 
 A collection of data representing particular variables of interest consisting on multiple records of the data in question. Examples include structured datasets such as tabular data, where records are stored in the rows of the tables and the variables as the columns, or unstructured datasets such as text, images, video or audio (among others). The values represented can be numeric or categorical, and may include missing values. Related to this, an EO data product is a dataset containing observations made by a remote sensing instrument and that is generated following a fixed specification and production procedure.
 
@@ -46,7 +46,7 @@ A collection of data representing particular variables of interest consisting on
 
 Subfield of Machine Learning primary concerned with the study and development of (deep) artificial neural networks (although other algorithms that may learn directly from raw data in an end-to-end way without requiring feature engineering can also be included). This field has seen an increase in interest in the past decade thanks to increase on data availability, computing resources and Open Source software.
 
-## Exploratory Data Analysis 
+## Exploratory Data Analysis
 
 An interactive analysis performed at the beginning of the project to explore the data and learn as much as possible from it. It informs many decisions about the development of a model: maximizing data understanding (data types, ranges, cardinality, correlations, outliers, etc.), identifying and correct data problems (missing data, uninformative features), test assumptions about the problem, uncover data biases.
 
@@ -66,15 +66,15 @@ The independent variable in an EO TDS can consist of original EO observations (e
 
 A Machine Learning Operation tool that can store the definition as well as the implementation of features, and serve them for online (real-time) inference with low latency and for offline (batch) inference with high throughput. It provides a centralized implementation of the features so that different models requiring the same feature can access a single storage entity (feature registry).
 
-## In-situ dataset
+## In-situ dataset
 
 Measurements taken in-situ (i.e. situated in the original place) of the measured target variable. In an EO context in-situ data are typically collected in field/ground campaigns, over cal/val sites, through surveys or instrument measurements.
 
-## Machine Learning
+## Machine Learning
 
 Subfield of Artificial Intelligence concerned with the study of algorithms that are capable of learning and adapt to a particular task (or set of tasks) directly from data without requiring explicit instructions. Different levels of human intervention are required depending on the algorithms, e.g feature engineering for traditional models such as SVMs or Random Forest, to models able to learn end to end from raw data, e.g artificial neural networks.
 
-## Machine Learning Operations
+## Machine Learning Operations
 
 Set of best practices and practices and methods for an efficient end-to-end development and operation of performant, scalable, reliable, automated and reproducible ML solutions in a real production setting.
 
@@ -110,7 +110,7 @@ Reference datasets are an umbrella term covering in- situ data, ground truth or 
 
 An orchestrated, tracked and versioned workflow that can be reproduced and inspected.
 
-## Semantic Versioning
+## Semantic versioning
 
 Versioning scheme identifying each version with a number containing three parts X.Y.Z.:
 
@@ -126,7 +126,7 @@ Test datasets are typically a subset of the training dataset retained from train
 
 Essential element dataset to train and parameterise a ML model, consisting of reference values of the target variable (dependent or Y variable, commonly referred to as “label”) and the predictive features (independent or X variables) which typically represent spatially and temporally collocated EO data or derived features that are spatially and temporally collocated with the reference data. Training datasets (TDS) are paired combinations of reference values and EO features in order to train a ML model. However unpaired TDS are also important and need to be considered as these allow pairing with various EO features such as different sensor data, data products or metrics/statistics. An important consideration is also different levels of granularity of EO TDS such as (1) dataset level (e.g. European Crop Types), (2) measurement level (e.g. Wheat parcel # 5362) and (3) pixel level (e.g. all pixel level time series of EO features contained in parcel # 5362). TDS have temporal and spatial representativeness. For example, an in-situ measurement of a biophysical variable has a discrete time stamp when the measurement was taken, and depending on the measurement procedure it will only be representative of a certain spatial unit for the target variable. Training datasets are usually extracted from datasets as a split, leaving some data left for validation and/or testing purposes. Datasets without labels can still be considered training datasets for unsupervised learning applications.
 
-## Validation dataset
+## Validation dataset
 
 Dataset subset used for evaluating ML models during training. It is typically extracted from the training dataset (and hence it is not used for training) and useful for hyperparameter tuning. Once the best set of hyperparameters is found, it can be used for training to produce the final model (that is evaluated with a test dataset). Validation is usually performed with a held-out validation dataset or using cross validation.
 
@@ -138,515 +138,3 @@ Tracking the dependencies and evolution of a software project (e.g. version 1.0 
 
 - [aireo](https://www.aireo.net/glossary/)
 - [ogc](https://www.ogc.org/ogc/glossary/)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
