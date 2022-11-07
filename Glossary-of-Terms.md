@@ -134,7 +134,8 @@ Dataset subset used for evaluating ML models during training. It is typically ex
 
 Tracking the dependencies and evolution of a software project (e.g. version 1.0 of a dataset may have 10 features, version 2.0 15 features). Typically the approach followed to manage this is Semantic Versioning.
 
-Other reference glossaries:
+## Other reference glossaries
+
 - [aireo](https://www.aireo.net/glossary/)
 - [ogc](https://www.ogc.org/ogc/glossary/)
 
