@@ -1,3 +1,3 @@
 Welcome to the EOTDL wiki!
 
-- [Glossary](/glossary)
+- [Glossary](https://github.com/earthpulse/eotdl/wiki/Glossary)
