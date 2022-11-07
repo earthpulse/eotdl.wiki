@@ -1,5 +1,3 @@
-# Glossary of terms
-
 ## AI Ready
 
 An emerging concept that, in analogy to ARD, describes a higher level of data preparation that allows for the direct employment of the data in AI / ML workflows. AI- readiness also refer to self-explanatory TDS or models that simplify the use by non (EO) domain experts. FAIR data principles arguably will play a key role in the definition of Ai-readiness in EO.  
